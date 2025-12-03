@@ -1,0 +1,5 @@
+{
+  "platform_name": "Android",
+  "automation_name": "uiautomator2",
+  "uri": "http://localhost:4723/wd/hub"
+}
