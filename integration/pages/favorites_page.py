@@ -1,5 +1,4 @@
 from appium.webdriver.common.appiumby import AppiumBy
-
 from framework.elements.button import Button
 from framework.elements.label import Label
 from integration.pages.base_page import BasePage

@@ -6,3 +6,6 @@ class Button(BaseElement):
         self.__locator = locator
         self.__name = name
         super().__init__(locator, name)
+
+    def scroll_and_click(self):
+        self.scroll_to_element().click()
