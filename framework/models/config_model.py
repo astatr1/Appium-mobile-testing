@@ -6,3 +6,5 @@ class ConfigModel(BaseModel):
     automation_name: str
     app_package: str
     uri: str
+    auto_accept_alerts: bool
+    auto_grant_permissions: bool

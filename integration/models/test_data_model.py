@@ -7,3 +7,4 @@ class TestDataModel(BaseModel):
     memory_capacity: int
     product_position: int
     count_product_in_cart: int
+    second_app_package: str

@@ -2,6 +2,7 @@ from appium.webdriver import WebElement
 from selenium.common import TimeoutException, NoSuchElementException
 from selenium.webdriver.support.wait import WebDriverWait
 from framework.driver.appium_driver import AppiumDriver
+from framework.utils.logging import Logging
 
 
 class BaseElement:
@@ -44,8 +45,11 @@ class BaseElement:
                 )
             else:
                 return self._find_element().is_displayed()
+
+            Logging.debug_log(f"Элемент {self.__name} отображается", True)
             return True
         except (TimeoutException, NoSuchElementException, Exception):
+            Logging.debug_log(f"Элемент {self.__name} не отображается", True)
             return False
 
     def get_text(self) -> str:

@@ -21,6 +21,9 @@ class AppiumDriver(metaclass=SingletonMeta):
             options.platform_name = self.__config.platform_name
             options.automation_name = self.__config.automation_name
             options.app_package = self.__config.app_package
+            options.auto_accept_alerts = self.__config.auto_accept_alerts
+            options.auto_grant_permissions = (
+                self.__config.auto_grant_permissions)
 
             self.__driver = webdriver.Remote(command_executor=self.__config.uri,
                                              options=options)

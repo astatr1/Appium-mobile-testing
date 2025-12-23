@@ -1,7 +1,8 @@
 import pytest
 from framework.models.config_model import ConfigModel
 from framework.driver.appium_driver import AppiumDriver
-from framework.difinitions import CONFIG_PATH, TEST_DATA_PATH
+from framework.definitions import CONFIG_PATH, TEST_DATA_PATH
+from framework.utils.app_utils import AppUtils
 from framework.utils.json_loader import JsonLoader
 from integration.models.test_data_model import TestDataModel
 
@@ -24,5 +25,5 @@ def appium_driver(config_data: ConfigModel):
 
     yield
 
-    AppiumDriver().driver().terminate_app(config_data.app_package)
+    AppUtils.close_current_app()
     AppiumDriver().quit()
